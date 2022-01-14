@@ -22,4 +22,4 @@ Our mid-semester demo videos can be found here:
 2. Power management demo -- https://youtu.be/Mx6LJpP9_fM
 
 ## Documentation
-Documentation, including guidelines for reproducing our work, is found in the [Reproducing our work](https://github.com/jfswitzer/smartphone-servers/wiki/III.-Reproducing-our-work) section.
+Documentation, including guidelines for reproducing our work, is found in the [Reproducing our work](https://github.com/jfswitzer/The_Renee_Project/wiki/III.-Reproducing-our-work) section.
