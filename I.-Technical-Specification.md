@@ -1,5 +1,5 @@
 ## _A. Overview_
-<img align="left" src="https://github.com/jfswitzer/smartphone-servers/blob/main/reports/images/sys_diagram.png" alt="system diagram" width="400"> 
+<img align="left" src="https://github.com/jfswitzer/The_Renee_Project/blob/main/reports/images/sys_diagram.png" alt="system diagram" width="400"> 
 
 The data center consists of three main components: the **phone bank** itself, a collection of used smartphones; a **smartplug-enabled power strip**, which allows power to the phones to be controlled remotely; and a **central management device**, or manager, which is responsible for managing power and distributing tasks among the phones. 
 
