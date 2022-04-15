@@ -171,15 +171,15 @@ By default, the UT root is read-only. To enable writes:
 
 ### 4. Get the files on the phone
 == Option 1 ==
-Install git and clone this repo (you will need to connect the phone to the internet to do so.)
+Install git and clone this repo (you will need to connect the phone to the internet to do so.) \
 `sudo apt-get update` \
 `sudo apt-get install git` \
 `git clone https://github.com/jfswitzer/The_Renee_Project` \
 == Option 2 ==
-Clone the repo on your own machine (not the phone):
+Clone the repo on your own machine (not the phone): \
 `git clone https://github.com/jfswitzer/The_Renee_Project` \
-Also on your own machine, use adb to push the files:
-`adb push The_Renee_Project /home/phablet/`
+Also on your own machine, use adb to push the files: \
+`adb push The_Renee_Project /home/phablet/` \
 ### 5. Repartition the drive by running [repartition.sh](https://github.com/jfswitzer/The_Renee_Project/blob/main/phones/repartition.sh).
 UT allocates very little space for systems' folders, making it difficult to install packages. This script fixes this.
 `cd smartphone-servers/setup_scripts` \
