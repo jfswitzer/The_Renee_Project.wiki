@@ -1,3 +1,9 @@
+# Putting Ubuntu Touch on Nexus 4
+1. Enable developer mode in Android
+- 
+
+## Common problems
+1. Stuck on 'Download mode': Try turning it off and on again.
 # Quickstart 
 ## Requirements
 - Raspberry Pi
