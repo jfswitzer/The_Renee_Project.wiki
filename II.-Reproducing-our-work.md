@@ -1,7 +1,8 @@
 # Putting Ubuntu Touch on Nexus 4
+0. Download the UBports installer: https://devices.ubuntu-touch.io/installer/
 1. Enable developer mode in Android
-- 
-
+2. Open the UBports installer and start the installation process, to the point where the bootloader is unlocked. (Enter bootloader mode by holding all of the buttons at once). At this point, the phone will likely enter a loading state (with little dots spinning around). Let the phone sit until it reboots to Android.
+3. Enter the bootloader mode again and reopen the UBports software. Go through the installation process again, and this time the bootloader should already be unlocked.
 ## Common problems
 1. Stuck on 'Download mode': Try turning it off and on again.
 # Quickstart 
