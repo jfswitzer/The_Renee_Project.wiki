@@ -5,6 +5,7 @@
 3. Enter the bootloader mode again and reopen the UBports software. Go through the installation process again, and this time the bootloader should already be unlocked.
 ## Common problems
 1. Stuck on 'Download mode': Try turning it off and on again.
+2. Buttons are stuck or finicky: This is an issue with older phones. It would be nice if there was a way to reboot without pressing buttons.
 # Quickstart 
 ## Requirements
 - Raspberry Pi
