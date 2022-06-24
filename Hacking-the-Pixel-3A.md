@@ -6,8 +6,9 @@ Instructions for getting DeathStarBench running on a cluster of Pixel 3As.
 
     For the Pixels (sargo) we use Halium version 9.0. https://docs.ubports.com/en/latest/porting/introduction/Intro.html
 
-2. **Preparation:**
+2. **Prepare the phone:**
 
     Revert the factory image according to the instructions here: https://devices.ubuntu-touch.io/device/sargo/. Unlock the bootloader.
 
-3. 
+3. **Prepare your build environment:**
+    https://docs.ubports.com/en/latest/porting/build_and_boot/H9_setup_sources.html
