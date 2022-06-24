@@ -12,3 +12,4 @@ Instructions for getting DeathStarBench running on a cluster of Pixel 3As.
 
 3. **Prepare your build environment:**
     https://docs.ubports.com/en/latest/porting/build_and_boot/H9_setup_sources.html
+    Note: `repo sync` will take a _long_ time
