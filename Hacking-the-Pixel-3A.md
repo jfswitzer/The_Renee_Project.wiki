@@ -26,3 +26,7 @@ You will then have to manually enable the following options: <br>
 * **overlayfs**: File system --> Overlay filesystem support
 
 To select, press enter 1-2 times until the option is selected with a `*`
+
+### Troubleshooting
+
+1. On Ubuntu, you may have to install ncurses: https://www.cyberciti.biz/faq/linux-install-ncurses-library-headers-on-debian-ubuntu-centos-fedora/
