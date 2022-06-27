@@ -10,6 +10,10 @@ Instructions for getting DeathStarBench running on a cluster of Pixel 3As.
 
     Revert the factory image according to the instructions here: https://devices.ubuntu-touch.io/device/sargo/. Unlock the bootloader.
 
+3. **Put UT on the phone**
+
+    Now follow the instructions to put Ubuntu Touch on the phone.
+
 3. **Prepare your build environment:**
     https://docs.ubports.com/en/latest/porting/build_and_boot/H9_setup_sources.html
     Note: `repo sync` will take a _long_ time
