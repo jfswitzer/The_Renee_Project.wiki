@@ -29,4 +29,4 @@ To select, press enter 1-2 times until the option is selected with a `*`
 
 ### Troubleshooting
 
-1. On Ubuntu, you may have to install ncurses: https://www.cyberciti.biz/faq/linux-install-ncurses-library-headers-on-debian-ubuntu-centos-fedora/ and libtinfo `sudo apt-get install libtinfo-dev`
+1. On Ubuntu, you may have to install libtinfo `sudo apt-get install libtinfo-dev`
