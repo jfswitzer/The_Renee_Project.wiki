@@ -29,6 +29,6 @@ To select, press enter 1-2 times until the option is selected with a `*`
 
 ### Troubleshooting
 
-1. On Ubuntu, you may have to install libtinfo `sudo apt-get install libtinfo-dev`
+1. On Ubuntu, you may have to install libtinfo `sudo apt-get install libtinfo5`
 
 2. If you have to run the script more than once, in between you should cd into `kernel/google/bonito` and run `git checkout scripts`
