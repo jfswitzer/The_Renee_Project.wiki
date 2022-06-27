@@ -25,4 +25,4 @@ You will then have to manually enable the following options: <br>
 * **vxlan**: Device drivers --> Network device support --> Network core driver support --> Virtual eXtensible Local Area Network (VXLAN)
 * **overlayfs**: File system --> Overlay filesystem support
 
-To select, press enter twice so that the option is selected with a `*`
+To select, press enter 1-2 times until the option is selected with a `*`
