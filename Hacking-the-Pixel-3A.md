@@ -21,6 +21,8 @@ Run the script, and you should eventually see the kernel config menu:<br>
 ![Screenshot from 2022-06-27 15-11-45](https://user-images.githubusercontent.com/31748304/176045560-04733a27-3aa4-434a-accf-8db6d82dfa70.png)
 
 You will then have to manually enable the following options: <br>
-* **mqueue**: General setup --> POSIX message queues --> mequeue
+* **mqueue**: General setup --> POSIX message queues
 * **vxlan**: Device drivers --> Network device support --> Network core driver support --> Virtual eXtensible Local Area Network (VXLAN)
 * **overlayfs**: File system --> Overlay filesystem support
+
+To select, press enter twice so that the option is selected with a `*`
