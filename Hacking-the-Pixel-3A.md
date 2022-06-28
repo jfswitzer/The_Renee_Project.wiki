@@ -1,3 +1,4 @@
+## Kernel Set Up
 **Data repository:** https://drive.google.com/drive/u/1/folders/1CZAWOJIRUezTlZwUd391dDPrKGHZL-z1
 
 Instructions for getting DeathStarBench running on a cluster of Pixel 3As.
@@ -36,3 +37,5 @@ To select, press enter 1-2 times until the option is selected with a `*`
 1. On Ubuntu, you may have to install libtinfo `sudo apt-get install libtinfo5`
 
 2. If you have to run the script more than once, in between you should cd into `kernel/google/bonito` and run `git checkout scripts`
+
+## Docker and other dependencies
